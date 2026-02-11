@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Mitchell & Allen</h1>
+<p>Save the date</p>
+
+</body>
+</html>
